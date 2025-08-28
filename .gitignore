@@ -40,3 +40,5 @@ site
 
 .gemini/
 gha-creds-*.json
+.env.local
+.env
