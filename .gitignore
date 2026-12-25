@@ -42,3 +42,7 @@ site
 gha-creds-*.json
 .env.local
 .env
+.env.local
+.env
+.env.local
+.env
